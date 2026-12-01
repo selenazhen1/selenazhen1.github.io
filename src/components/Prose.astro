@@ -53,6 +53,16 @@
     color: var(--c-text);
   }
 
+  /* Math variables, written as <var> in Markdown. A serif italic keeps a lone I reading as a
+     letter; in the sans italic it looks like a slash. */
+  .prose :global(var) {
+    padding-inline: 0.04em;
+    font-family: var(--font-math);
+    font-size: 1.08em;
+    font-style: italic;
+    color: var(--c-text);
+  }
+
   .prose :global(a) {
     color: var(--c-accent);
   }

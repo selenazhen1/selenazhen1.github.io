@@ -47,6 +47,8 @@
   /* ── Typography ───────────────────────────────────────── */
   --font-sans: 'Archivo Variable', 'Archivo', 'Helvetica Neue', Arial, sans-serif;
   --font-mono: 'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+  /* Math variables in prose (<var>): system serif italics, as in printed equations. */
+  --font-math: Georgia, 'Times New Roman', serif;
 
   /* Width axis of Archivo: wide display cuts read as motorsport / technical. */
   --stretch-display: 118%;
