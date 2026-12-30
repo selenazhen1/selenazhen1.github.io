@@ -4,8 +4,7 @@ export const SITE = {
   title: 'Selena Zhen — Mechanical Engineering Portfolio',
   description:
     'Portfolio of Selena Zhen, mechanical engineering student at UCLA focused on aerodynamics: CAD, CFD, and composite fabrication.',
-  tagline:
-    'Mechanical engineering student at UCLA focused on aerodynamics — from CFD to carbon fiber.',
+  tagline: 'Mechanical engineering student at UCLA focused on aerodynamics and engineering design.',
   location: 'Los Angeles, CA',
   email: 'selenazhen0@gmail.com',
   linkedin: 'https://www.linkedin.com/in/selenazhen',

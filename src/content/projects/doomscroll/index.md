@@ -1,66 +1,61 @@
 ---
 title: Doomscroll — 3 lb Beetleweight Combat Robot
 section: design
-organization: ASME at UCLA
+organization: ASME at UCLA — Combat Robotics
 dates: Oct 2026 – Present
 startDate: 2026-10-01
-role: Chassis & Weapon Design
-tools: ['SolidWorks (CAD, mass properties)', GoodNotes (concept sketching), 3D printing]
+role: Weapon & Chassis Design
+tools:
+  - SolidWorks 2026
+  - SolidWorks Simulation
+  - RunAmok spinner calculator
+  - GoodNotes
+  - 3D printing
 status: in-progress
 summary: >-
-  A 3 lb beetleweight vertical spinner built to SPARC rules. I'm leading the robot's design, and
-  after the preliminary design review I redesigned the weapon from about 50 J to about 250 J of
-  stored energy.
-cover: ./concept-sketch.png
-coverPosition: 82% 50%
+  I'm designing the weapon and chassis for a 3 lb vertical spinner. Moving more of the weapon's mass
+  to the rim raised its projected stored energy from about 50 J to 400 J, and I balanced it to
+  within 0.003 in of the spin axis in CAD.
+cover: ./weapon-pulley.jpg
 coverAlt: >-
-  Hand-drawn concept sketch of the updated design in top, side, and isometric views on grid paper,
-  color-coded with a legend: chassis in black, wheels in pink, long forks in red, weapon plates in
-  purple, and the new, larger weapon in green.
+  Front view of the Doomscroll CAD assembly. A gray steel spinner rises between two upright holders,
+  with a grooved hub, an orange motor, and color-coded electronics inside the chassis.
 coverCaption: >-
-  Top, side, and isometric views of the updated concept with the new weapon, color-coded: chassis
-  (black), wheels (pink), long forks (red), weapon plates (purple), and weapon (green).
+  My current SolidWorks assembly shows the Rev2 weapon clamped between two aluminum hubs, one with
+  a belt groove. The two holders sit between the drive gearmotors and wheels, with the electronics
+  inside the chassis.
 gallery:
-  - src: ./first-weapon-sketch.png
+  - src: ./weapon-pulley-closeup.jpg
     alt: >-
-      Sketch of the first weapon, a compact single-tooth hook with a shaft hole, annotated "AR500:
-      3/8 in", "shaft center to tip: 2.4 in", and a 0.9 in spike width.
+      Side view of the hub showing the belt groove and recessed screw holes behind the gray weapon
+      holder, with the shaft hole near the top of the holder.
     caption: >-
-      The first weapon, a compact single-tooth hook in 3/8 in AR500, 2.4 in from the shaft center to
-      the tip. It stored only about 50 J, so I replaced it.
-  - src: ./weapon-sketch.png
-    alt: >-
-      Sketch of the redesigned weapon, a tall blade with a wide upper end, a hub circle marked "Ø1.25
-      in", a 6 in overall height, and notes reading "AR500: 1/4 in" and "shaft center to tip: 3.25
-      in".
-    caption: >-
-      The new weapon: 6 in tall, cut from 1/4 in AR500, 3.25 in from the shaft center to the tip,
-      with a 1.25 in diameter hub section.
+      Four #10-32 button-head screws clamp the weapon between the aluminum hubs. This close-up shows
+      the belt groove on the pulley hub and the shaft hole in the 1/2 in holder.
   - src: ./weapon-cad.jpg
     alt: >-
-      SolidWorks render of the redesigned weapon: a gray steel blade with a large cutout in its wide
-      upper end, an angled tooth at one corner, three small holes around the hub, and a
-      center-of-mass symbol in the shaft hole.
+      Early Rev2 model with a large window in the wide end, three small holes above the shaft hole,
+      and a center-of-mass marker inside it.
     caption: >-
-      The new weapon in SolidWorks (0.556 lb), with the striking tooth on the angled face of the
-      wide end. The large cutout and three small holes put the center of mass on the shaft axis,
-      marked by the symbol in the shaft hole.
-  - src: ./chassis-frame-rev1.jpg
+      In this early version of Rev2, I used three small holes and a large window to bring the center
+      of mass closer to the spin axis. I later switched to a four-hole hub pattern and brought the
+      offset down to 0.003 in.
+  - src: ./concept-sketch.png
     alt: >-
-      SolidWorks screenshot of the first chassis frame revision: a gray U-shaped frame with thick side
-      walls, wheel pockets with axle holes, and a slanted front.
+      Hand-drawn top, side, and isometric views on grid paper showing two long forks extending past
+      the wheels on either side of the vertical spinner.
     caption: >-
-      First revision of the chassis frame in SolidWorks (DS-CH-Frame-Rev1), to be 3D printed. Each
-      side wall has a pocket for the two wheels with holes for the axles, and the slanted front works
-      as a wedge.
-  - src: ./interior-layout.png
+      My GoodNotes concept sketch shows the chassis in black, wheels in pink, long forks in red,
+      weapon plates in purple, and weapon in green.
+    wide: true
+  - src: ./chassis-interior.jpg
     alt: >-
-      Top-view sketch of the chassis interior with color-coded blocks for the battery, two
-      gearmotors, weapon motor, ESCs, power distribution board, and receiver.
+      Overhead CAD view with the weapon removed. Two gray holders stand between the orange weapon
+      motor and yellow receiver, with a green battery along the back wall and a gearmotor on each side.
     caption: >-
-      Rough placement of every electronic part inside the chassis: battery, power distribution
-      board, gearmotors, weapon motor, ESCs, and receiver. I used this layout to set the interior at
-      7 × 4 × 2 in.
+      I removed the weapon from the CAD view to show the electronics around the two holders. The
+      power distribution board sits on the battery, with a drive gearmotor and speed controller on
+      each side of the chassis.
     wide: true
 featured: true
 order: 2
@@ -68,171 +63,230 @@ order: 2
 
 ## Overview
 
-Doomscroll is a 3 lb beetleweight combat robot I'm designing with a team of four in UCLA's ASME
-club, built to SPARC beetleweight rules. The team split the robot into four subsystems: chassis,
-weapon, drivetrain, and electronics. I'm responsible for the chassis and weapon, but I've been
-driving the design of the whole robot so far.
+Doomscroll is a 3 lb combat robot I'm designing with a team of four in UCLA's ASME club. We're
+following SPARC beetleweight rules, and I'm responsible for the weapon and chassis.
 
-The robot is a vertical spinner with a single-tooth AR500 steel weapon, a 3D-printed chassis with a
-slanted front wedge, side forks, aluminum front armor, and four belt-linked wheels. After the
-preliminary design review in November 2026, I redesigned the weapon: its stored energy went from
-about 50 J to about 250 J, which clears our 150 J target. I'm now finishing the full CAD assembly
-for the final design review in January 2027.
+I designed a vertical spinner with a single-tooth AR500 steel weapon. The belt drive gives it a
+reduction of about 2:1. I designed the complete weapon mount, including the dead shaft, bearings,
+and machined aluminum hubs. The chassis has a slanted front, side forks, aluminum front armor, and
+four belt-linked drive wheels.
+
+I presented Doomscroll at our preliminary design review in November 2026. I'm now finishing the
+full CAD assembly for the final design review the week of January 11, 2027. We haven't built or
+tested the robot yet. The performance figures below come from CAD and design calculations.
 
 ## The problem
 
-We started from a blank page with a hard limit: the whole robot — weapon, armor, motors, and battery
-— had to stay under 3 lb and still survive being hit by other robots. Every choice affects weight,
-durability, and where the center of mass ends up. We also set a performance target: the weapon had
-to store at least 150 J of kinetic energy at full speed. Before I could CAD anything, I had to know
-the size of every part and justify every dimension.
+We started from a blank page with a hard limit. The whole robot, including the weapon, armor,
+motors, and battery, had to stay under 3 lb and still survive hits from other robots. Every choice
+affects weight, durability, and where the center of mass ends up. Before I started CAD, I had to
+know the size of each part and justify every dimension.
+
+Our club leads recommended a weapon tip speed of about 250 mph (110 m/s). They also warned that
+above about 250 J of stored energy, recoil could damage our own robot. My goal was to store at
+least 150 J.
 
 ## Weapon redesign
 
-### Weapon type
+### First design (Rev1)
 
-I chose a vertical spinner. A vertical spinner hits upward, so each hit can flip or launch the
-opponent, which suits an aggressive, attacking style. Horizontal spinners usually hit sideways and
-can leave the robot easier to flip with a wedge.
+I chose a vertical spinner because it hits upward and can flip or launch an opponent, which suits
+an aggressive driving style. Horizontal spinners usually hit sideways and can be easier to flip
+with a wedge.
 
-### First weapon, and why I replaced it
+My first weapon was a small single-tooth hook in 3/8 in AR500 steel. It measured 2.4 in from the
+shaft center to the tip. When I calculated its stored energy, I got about 50 J, only a third of my
+target. Most of the mass sat close to the shaft.
 
-My first weapon was a small single-tooth hook cut from 3/8 in AR500 steel, 2.4 in from the shaft
-center to the tip. When I calculated its stored energy, it came to only about 50 J — a third of our
-150 J target. The problem was that most of its mass sat close to the shaft.
+Stored kinetic energy is <var>KE</var> = ½<var>I</var><var>ω</var>², where <var>I</var> is the
+moment of inertia and <var>ω</var> is the spin speed. Mass farther from the axis contributes much
+more to <var>I</var>. Making the hook thicker would still leave most of that extra mass close to
+the shaft.
 
-Stored energy is <var>E</var> = ½<var>I</var><var>ω</var>², where <var>I</var> is the moment of inertia and <var>ω</var> is the spin speed. Mass far
-from the axis adds much more to <var>I</var> than mass near it, so a small, compact weapon can't store much
-energy, no matter how thick it is.
+### Moving mass to the rim (Rev2)
 
-### New weapon
+I switched to thinner 1/4 in AR500 and used the weight I saved to make the weapon larger. I drew
+a large outer ring with a window through it and a long tail that carries the striking tooth. The
+tip is now 3.24 in from the spin axis and sweeps a circle about 6.5 in across.
 
-I redesigned the weapon to be larger and thinner. It's now cut from 1/4 in AR500 instead of 3/8 in,
-and the weight I saved went into making it bigger: 6 in tall, with the striking tooth 3.25 in from
-the shaft center. The tooth is on the wide end of the weapon. The weapon spins upward into the
-opponent, so the angled face of this end is what hits. The blade weighs 0.556 lb in CAD.
+The weapon weighs about 0.55 lb in CAD. SolidWorks Mass Properties gave me a moment of inertia of
+2.335 lb·in² (0.000683 kg·m²). That's about **eight times the moment of inertia** of Rev1 for less
+than twice the mass.
 
-A single-tooth weapon is unbalanced, so I used SolidWorks mass properties to move the center of mass
-onto the center of the shaft hole. I did this with a large cutout in the upper section and three
-small holes around the hub, and I'll refine both as the design is finalized.
+### Balancing the weapon
 
-| Property                      | First weapon | New weapon |
-| ----------------------------- | ------------ | ---------- |
-| AR500 thickness               | 3/8 in       | 1/4 in     |
-| Shaft center to tip           | 2.4 in       | 3.25 in    |
-| Stored energy (target: 150 J) | ~50 J        | ~250 J     |
+My first version of Rev2 had its center of mass 0.065 in off the spin axis. That sounds tiny, but
+the shaking force is <var>F</var> = <var>m</var><var>e</var><var>ω</var>², where <var>m</var>
+is the weapon mass and <var>e</var> is the offset. At full speed, that worked out to about 480 N,
+roughly 36 times the weight of the whole robot.
 
-### Weapon energy and speed
+I adjusted the window and counterweight geometry over several rounds, checking Mass Properties
+after each change. I brought the offset down to **0.003 in**, inside my 0.005 in target. When I
+added a fourth bolt hole for the hubs, I checked again. The offset was still 0.003 in.
 
-I took the moment of inertia from SolidWorks and combined it with the motor's speed. The weapon
-motor is a 2200 kV brushless motor on a 3S battery, connected to the weapon through a 2.5:1 gear
-reduction. That gives the weapon about 250 J of stored energy — well above the 150 J target — at a
-tip speed of about 80 m/s (around 9,250 RPM). The reduction trades some speed for torque, which this
-small motor needs to bring a heavy steel weapon up to speed in a reasonable time.
+| Rev2 balance                          | Initial  | Revised  |
+| ------------------------------------- | -------- | -------- |
+| Center-of-mass offset                 | 0.065 in | 0.003 in |
+| Estimated shaking force at full speed | ~480 N   | ~20 N    |
 
-### Improving tip speed
+I also completed an initial static finite element analysis (FEA) of the weapon in SolidWorks
+Simulation.
 
-80 m/s is on the low side, so I'm looking at ways to raise it:
+## Choosing the belt reduction
 
-- **Lower the gear reduction (my current plan).** Tip speed is proportional to the weapon's RPM, so
-  going from 2.5:1 to 2:1 would raise it from about 80 m/s to about 100 m/s. Because energy scales
-  with speed squared, stored energy would rise to roughly 390 J. The trade-off is less torque: the
-  weapon would take longer to spin up and the motor would draw more current, so I need to check
-  that against the motor's rating (about 12 A for 60 s).
-- **Raise the voltage.** A 4S battery would add about 33% more speed. The weapon ESC and drive
-  electronics support 4S, but this weapon motor is only rated for 2–3S, so this would need a
-  different motor.
-- **Lengthen the weapon or move more of its mass to the outer edge.** A longer weapon raises both
-  tip speed and energy; moving mass outward raises energy. Both are limited by the robot's size and
-  the 3 lb weight limit.
+I entered the moment of inertia from SolidWorks into the RunAmok spinner calculator to compare
+three reductions. The weapon motor is a 2200 kV brushless outrunner on a 3S battery. I assumed the
+weapon would reach about 85% of its free speed and used 32 mΩ for the motor's internal resistance,
+following club guidance.
 
-| Gear reduction  | Tip speed | Stored energy |
-| --------------- | --------- | ------------- |
-| 2.5:1 (current) | ~80 m/s   | ~250 J        |
-| 2:1 (planned)   | ~100 m/s  | ~390 J        |
+I compared the projected speed and energy with the time it would take to spin up and the bite,
+or how deep the tooth can dig into the opponent on each hit.
 
-There's a trade-off on the other side too. A lower tip speed gives a single-tooth weapon more
-“bite,” meaning the tooth digs deeper into the opponent on each hit. I'll balance tip speed against
-bite and spin-up time as I finalize the gear ratio.
+| Estimate        | 3:1    | 2.5:1  | 2:1     |
+| --------------- | ------ | ------ | ------- |
+| Speed (RPM)     | 6,900  | 8,300  | 10,400  |
+| Tip speed       | 60 m/s | 72 m/s | 89 m/s  |
+| Stored energy   | 180 J  | 260 J  | 400 J   |
+| Bite            | 17 mm  | —      | 11.6 mm |
+| Spin-up at 12 A | 3 s    | —      | 7 s     |
+
+I chose **2:1** to get closer to the club's 110 m/s recommendation. That gives a projected tip
+speed of 89 m/s (about 200 mph), but the tooth gets less bite and the motor takes about 7 s to
+spin up at 12 A. I also expect the small motor to run hot.
+
+At about 400 J, I'm above the club's 250 J recoil warning. I plan to cap the throttle on the
+transmitter and stiffen the weapon mounts with a cross-brace. I can also add reinforcement plates.
+A larger motor in the 28xx–35xx size range is a possible future upgrade.
+
+## Weapon mount and belt drive
+
+### Shaft and holders
+
+I designed the weapon around a dead shaft. The shaft stays still while the weapon spins around it
+on bearings. I chose a partially threaded 1/4″-20 × 2-1/2″ socket head cap screw for the shaft.
+The bearings sit on the smooth, unthreaded section, and a nylon-insert locknut clamps the shaft
+through two 3D-printed holders.
+
+I chose 1/2 in holders over 3/8 in ones for stiffness. At 1/2 in thick, the printed parts weigh
+about as much as 1/4 in aluminum parts. I specified an oil-embedded bronze sleeve bushing for a
+press fit in each shaft hole. The $1.31 sleeve bushing does the same job as the $22 flanged bushing
+I first considered.
+
+### Hubs
+
+Four #10-32 screws on a 1.35 in bolt circle clamp the weapon between two machined 6061 aluminum
+hubs. I added the fourth hole at the bottom so the hubs clamp evenly all the way around.
+
+Each hub has a 19 mm boss that fits into the weapon's 0.75 in center hole. I left a 0.35 mm gap
+between the bosses so the screws pull the hubs tight against the weapon's faces before the bosses
+touch. I'll measure the hole after waterjet cutting and set the boss fit on the lathe.
+
+### Bearings and load path
+
+The hubs ride on two shielded R4 ball bearings. Open bearings would let debris in, and the 316
+stainless steel bearings I considered were rated for only about 2,300 RPM. Needle bearings would
+have required a hardened shaft and thrust washers.
+
+I traced the clamping load from one holder through the spacer, bearing inner ring, inner sleeve,
+second bearing inner ring, and second spacer to the other holder. The spacers and sleeve touch
+only the inner rings, so the clamping load stays off the spinning parts.
+
+### Belt drive
+
+I added a belt groove to one hub so it doubles as the weapon pulley. A 1/8 in round O-ring belt
+connects the 25 mm motor pulley to the 46 mm groove on the hub, giving a reduction of approximately
+2:1. I chose a U-shaped groove because a V-groove would have needed more width and depth
+and cut into the bolt holes. The round belt can also slip a little on a hard hit to protect the
+motor.
+
+The motor and weapon axes need to be at least 40 mm apart. Once I set the spacing, I'll use the
+belt-length formula and order an O-ring about 8% shorter than the calculated length to keep it
+tight.
+
+### Motor mount
+
+I first considered cutting a large window through one holder for the weapon motor, but that would
+have cut through the main load path. Instead, I designed a blind pocket with a 6 mm wall behind
+the motor. I slotted the shaft hole so I can slide the motor to tension the belt and left about
+1 mm of clearance around the motor's spinning outer case.
 
 ## Chassis and drivetrain
 
 ### Chassis
 
-The design review taught us that we don't need as much metal as we first thought. The entire
-chassis will be 3D printed, and the only metal outside the weapon will be the front aluminum armor
-plates. The interior is 7 × 4 × 2 in, which I sized from my sketch of the electronics layout. The
-frame walls start at 3/8 in thick, with top and bottom plates about 1/16 in thick. Pockets in the
-side walls hold the wheels, with axle holes through the walls. I modeled the first revision of the
-frame in SolidWorks (DS-CH-Frame-Rev1).
+I sized the 7 × 4 × 2 in chassis interior from my sketch of the electronics layout. Regular PLA
+would likely shatter on impact, so my leading option is ultra-high-molecular-weight polyethylene
+(UHMW). I set up a custom UHMW material in SolidWorks 2026 so I could check the weight in CAD.
 
-### Front wedge and forks
-
-At first I wanted two short forks in the middle near the weapon, but they would have been hard to
-manufacture and mount. Instead, I slanted the entire front of the chassis frame so it works as a
-wedge to get under other robots and lift them into the weapon. Long 0.4 in thick forks run along
-each side of the robot, and the front is armored with roughly 1/4 in aluminum plates.
+I slanted the front of the chassis so it acts as a wedge to get under opponents and lift them into
+the weapon. Long 3D-printed forks run along each side, and I'm designing aluminum plates to armor
+the front.
 
 ### Wheels and drivetrain
 
-Each side has two wheels, both 1.5 in in diameter and 0.6 in wide. A gearmotor drives one wheel on
-each side, and a belt links it to the second wheel, so all four wheels are driven. My first design
-used a large driven front wheel and a smaller unpowered rear wheel, mainly to shift weight toward
-the back. I changed to equal, belt-linked wheels because driving all four gives more traction and
-much more control when driving. The extra weight of the belt is worth it.
-
-### Prototyping plan
-
-Before we manufacture the real robot in AR500, aluminum, and the final print material, I plan to 3D
-print a small model of the full design. This lets me check fit, clearances, and assembly, and catch
-problems before we commit to expensive materials and machining.
+My first design had one large driven wheel and one smaller unpowered wheel on each side. I switched
+to equal wheels because driving all four gives me more traction and control. Each wheel is about
+1.75 in in diameter and 0.6 in wide. A gearmotor drives one wheel on each side, and a belt links
+it to the second wheel.
 
 ## Electronics
 
-Every part is sized to fit the interior layout and compatible with a 3S battery.
+In the CAD assembly, the battery sits along one long wall with the power distribution board on
+top. A drive gearmotor and its electronic speed controller (ESC) sit on each side, connected to
+the wheels. The two weapon holders stand in the middle of the chassis, with the weapon motor and
+its ESC on one side and the receiver and power switch on the other.
 
-| Component          | Part                                                    | Key specs                                                               |
-| ------------------ | ------------------------------------------------------- | ----------------------------------------------------------------------- |
-| Drive motors (×2)  | Just ’Cuz Robotics Blitz Pro 24 mm, brushless gearmotor | 5.2:1 gearbox, ~1500 RPM output on 3S, 70.5 g each, 6 mm steel D-shaft  |
-| Drive ESCs (×2)    | JCR-RC Mini 35A, AM32 firmware                          | Recommended by the manufacturer for the Blitz gearmotors                |
-| Weapon motor       | 2200 kV brushless outrunner (A2212-class)               | Rated for 2–3S, ~49 g; drives the weapon through a 2.5:1 gear reduction |
-| Weapon ESC         | Readytosky 35A, BLHeli_S firmware                       | Rated for 2–6S, 13 × 29 mm                                              |
-| Battery            | 3S 2200 mAh LiPo                                        | XT60 connector                                                          |
-| Power distribution | Just ’Cuz Basic PD Board                                | 32 × 20 mm, XT30 outputs                                                |
-| Power switch       | FingerTech Mini Switch                                  | 12.7 × 12.7 × 6.35 mm, 2.15 g                                           |
-| Receiver           | FlySky FS-iA6B                                          | 6 channels, 14.9 g                                                      |
+| Component          | Part and specifications                                                                                                                     |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Drive motors (×2)  | **Just ’Cuz Robotics Blitz Pro** 24 mm brushless gearmotors, 5.2:1 gearbox, ~1,500 RPM output on 3S, 70.5 g each, 6 mm steel D-shaft        |
+| Drive ESCs (×2)    | **JCR-RC Mini 35A** with AM32 firmware, recommended by the manufacturer for the Blitz gearmotors                                            |
+| Weapon motor       | **QWinOut 2212** 2200 kV brushless outrunner, 47 g, 3.17 mm shaft, rated for 12 A for 60 s, with an approximately 2:1 O-ring belt reduction |
+| Weapon ESC         | **Readytosky 35A** with BLHeli_S firmware, rated for 2–6S, 13 × 29 mm                                                                       |
+| Battery            | **3S 2200 mAh LiPo** with an XT60 connector                                                                                                 |
+| Power distribution | **Just ’Cuz Basic PD Board**, 32 × 20 mm, XT30 outputs                                                                                      |
+| Power switch       | **FingerTech Mini Switch**, 12.7 × 12.7 × 6.35 mm, 2.15 g                                                                                   |
+| Receiver           | **FlySky FS-iA6B**, 6 channels, 14.9 g                                                                                                      |
 
 ## Results
 
-- Presented the preliminary design review in November 2026
-- Redesigned the weapon from about 50 J to about 250 J of stored energy, clearing the 150 J target,
-  at a tip speed of about 80 m/s
-- Balanced the single-tooth weapon in CAD so its center of mass sits on the shaft axis
-- Simplified the chassis to a fully 3D-printed design with aluminum front armor, cutting weight and
-  making it easier to build
-- Switched to four belt-linked driven wheels for better control
-- Selected an electronics package where every part is sized and compatible with a 3S battery
-- Full CAD assembly in progress for the January 2027 final design review
+- I presented Doomscroll at the preliminary design review in November 2026.
+- Moving mass to the rim raised projected stored energy from about 50 J in Rev1 to about 400 J
+  in Rev2 at 2:1, with a projected tip speed of 89 m/s.
+- I reduced the weapon's center-of-mass offset from 0.065 in to 0.003 in in CAD. That brought
+  the estimated shaking force at full speed down from about 480 N to 20 N.
+- I compared three reductions, chose 2:1, and documented how I plan to manage recoil and motor
+  heating.
+- I designed a complete belt-driven mount on a dead shaft, choosing low-cost off-the-shelf parts
+  where possible.
+- I completed an initial static FEA study of the weapon in SolidWorks Simulation.
 
 ## What I learned
 
-This project taught me the engineering design process from the ground up: defining requirements,
-justifying each decision, and checking how one choice affects everything else before starting CAD.
+This project taught me the engineering design process from the ground up. I had to define
+requirements, justify each decision, and check how it affected the rest of the robot.
 
-The most important lesson so far came from the weapon. My first design looked reasonable but fell
-far short of our target. Running the numbers showed me that stored energy depends on where the mass
-sits, not just how much there is, and that changed how I designed the second weapon. I also learned
-that a motor's speed is only part of the picture: gear ratio decides how speed, torque, spin-up
-time, and energy trade against each other.
+My first weapon looked reasonable but fell far short of my target. Running the numbers showed me
+how much it matters where the mass sits. Balancing taught me a similar lesson about small errors.
+An offset of 0.065 in sounds tiny until you see that it creates hundreds of newtons of shaking
+force at speed.
 
-The design review taught me to question my assumptions, such as how much metal the chassis really
-needed. Since this is still a prototype, I expect parts of it to change, and I'm planning a printed
-model so those changes are cheap to make.
+Choosing the reduction meant weighing tip speed and energy against bite, spin-up time, and recoil.
+I had to pick one ratio and write down what I was giving up. Designing the mount taught me to
+trace the load path through every part and to explain each choice, from shielded bearings that
+keep out debris to a cheap bushing that does the same job as an expensive one and a belt that can
+slip before the motor breaks.
 
 ## Next steps
 
-- **Final design review** — January 2027
-- Finish the full CAD assembly
-- Finalize the weapon gear ratio (2.5:1 or 2:1), balancing tip speed against bite and spin-up time
-- 3D print a small model of the full design to check fit, clearances, and assembly before
-  manufacturing
+I'm finishing the full CAD assembly for our final design review the week of January 11, 2027.
+
+- Add the 6.5 in sweep circle to the assembly and run Interference Detection in SolidWorks. Move
+  the battery and connectors clear of the weapon and belt path.
+- Check that the weapon axis sits at least about 85 mm above the ground.
+- Set the motor-to-weapon spacing, order the O-ring belt, and finish modeling the spacers, sleeve,
+  and motor pulley.
+- Check the balance of the whole spinning assembly, including the weapon, both hubs, and screws.
+  Confirm that the robot weighs less than 3 lb.
+- Run further stress simulations on the weapon to build on the initial static study.
+- 3D print a small model of the full design to catch problems before we commit to expensive
+  materials and machining.

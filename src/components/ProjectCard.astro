@@ -87,6 +87,7 @@ const sizes =
 <style>
   .card {
     position: relative;
+    container-type: inline-size;
     display: grid;
     grid-template-rows: auto 1fr;
     border: 1px solid var(--c-line);
@@ -212,7 +213,7 @@ const sizes =
     color: var(--c-text);
   }
 
-  @media (max-width: 34rem) {
+  @container (max-width: 34rem) {
     .title-block {
       grid-template-columns: 1fr 1fr;
     }

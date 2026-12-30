@@ -16,11 +16,11 @@ export interface TimelineEntry {
 export const TIMELINE: TimelineEntry[] = [
   {
     organization: 'ASME at UCLA',
-    role: 'Doomscroll Combat Robot — Chassis & Weapon Design',
+    role: 'Weapon & Chassis Designer, Doomscroll Combat Robot',
     dates: 'Oct 2026 – Present',
     location: 'Los Angeles, CA',
     summary:
-      'Leading the design of a 3 lb vertical-spinner combat robot in a four-person team; responsible for the chassis and weapon.',
+      'Designing a 3 lb vertical spinner with a team of four. Redesigned the weapon in SolidWorks and checked it with static FEA.',
     kind: 'experience',
   },
   {
@@ -34,7 +34,7 @@ export const TIMELINE: TimelineEntry[] = [
   },
   {
     organization: 'Bruin Formula Racing',
-    role: 'Responsible Engineer, Rear Wing Aerodynamics',
+    role: 'Responsible Engineer, Rear Wing Aerodynamics (since Jun 2026)',
     dates: 'Sep 2025 – Present',
     location: 'Los Angeles, CA',
     summary:
@@ -52,7 +52,7 @@ export const TIMELINE: TimelineEntry[] = [
   },
   {
     organization: 'University of California, Los Angeles',
-    role: 'B.S. Mechanical Engineering · Interest: Aerodynamics',
+    role: 'B.S. Mechanical Engineering',
     dates: 'Expected Jun 2029',
     location: 'Los Angeles, CA',
     summary: 'Mechanical engineering with a focus on aerodynamics and vehicle design.',
@@ -67,13 +67,20 @@ export interface SkillGroup {
 
 export const SKILLS: SkillGroup[] = [
   {
-    label: 'CAD & Simulation',
-    items: ['SolidWorks', 'Engineering drawings', 'STAR‑CCM+ (CFD)', 'SolidWorks Simulation'],
+    label: 'Mechanical Design & Prototyping',
+    items: [
+      'SolidWorks',
+      'Design for 3D printing',
+      'Bearing and shaft design',
+      'Belt-drive design',
+      'Carbon-fiber layup',
+      'Fiberglass layup',
+      'Mold preparation',
+    ],
   },
   {
-    label: 'Manufacturing',
-    items: ['Carbon-fiber layup', 'Fiberglass layup', 'Mold preparation & coating'],
+    label: 'Analysis & Programming',
+    items: ['SolidWorks Simulation', 'STAR‑CCM+ (CFD)', 'C++', 'ESP32', 'Microsoft Office'],
   },
-  { label: 'Programming & Data', items: ['C++', 'Microsoft Excel'] },
   { label: 'Languages', items: ['English', 'Mandarin'] },
 ];
